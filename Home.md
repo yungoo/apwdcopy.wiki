@@ -12,7 +12,7 @@
 - use one master password to access all stored passwords
 
 
-## support platforms
+## supported platforms
 
 - MACOSX Chrome v75.xxx
 - Android v9
