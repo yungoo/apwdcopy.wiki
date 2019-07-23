@@ -1,0 +1,2 @@
+- Determine system architecture
+- Schedule product milestones
